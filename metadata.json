@@ -1,0 +1,6 @@
+{
+  "name": "Goldn Portfolio",
+  "description": "Premium personal portfolio website for Goldn, a creative web designer and developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
