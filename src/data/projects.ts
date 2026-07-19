@@ -36,9 +36,9 @@ export const projects: ProjectData[] = [
     },
     designGoals: ["Strengthen branding", "Improve user experience", "Increase engagement"],
     visualHighlights: [
-      "https://images.unsplash.com/photo-1555543168-caebd450d032?w=1600&h=900&fit=crop",
-      "https://images.unsplash.com/photo-1517448882890-a7d08bcf7dbf?w=1600&h=900&fit=crop",
-      "https://images.unsplash.com/photo-1596205739678-7a54a7c0f188?w=1600&h=900&fit=crop"
+      "https://images.unsplash.com/photo-1571613316887-6f8d5cbf7ef7?w=1600&h=900&fit=crop",
+      "https://images.unsplash.com/photo-1532634922-8fe0b757fb13?w=1600&h=900&fit=crop",
+      "https://images.unsplash.com/photo-1560942485-b2a11cc13456?w=1600&h=900&fit=crop"
     ],
     keyFeatures: ["Interactive UI", "Custom Animations", "Responsive Design"],
     techStack: ["Next.js", "Framer Motion", "Tailwind CSS"],
@@ -61,9 +61,9 @@ export const projects: ProjectData[] = [
     },
     designGoals: ["Bold visuals", "Interactive engagement", "Increase conversions"],
     visualHighlights: [
-      "https://images.unsplash.com/photo-1550505194-e810ce84b424?w=1600&h=900&fit=crop",
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&h=900&fit=crop",
-      "https://images.unsplash.com/photo-1628191010210-a59de33e5941?w=1600&h=900&fit=crop"
+      "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=1600&h=900&fit=crop",
+      "https://images.unsplash.com/photo-1567103472667-6898f3a83cd2?w=1600&h=900&fit=crop",
+      "https://images.unsplash.com/photo-1625772291427-f34a45019af5?w=1600&h=900&fit=crop"
     ],
     keyFeatures: ["Parallax Scrolling", "Modern UX", "Fast Performance"],
     techStack: ["React", "CSS Modules", "Vercel"],
